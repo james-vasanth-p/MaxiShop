@@ -1,0 +1,30 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36310.24
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaxiShop.Web", "MaxiShop.Web\MaxiShop.Web.csproj", "{F7102CC2-B183-496D-A20D-4D2B9E97ECBA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F7102CC2-B183-496D-A20D-4D2B9E97ECBA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7102CC2-B183-496D-A20D-4D2B9E97ECBA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F7102CC2-B183-496D-A20D-4D2B9E97ECBA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7102CC2-B183-496D-A20D-4D2B9E97ECBA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{F7102CC2-B183-496D-A20D-4D2B9E97ECBA} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CC7C8BEB-B9F9-48A6-9364-F5A881AF6389}
+	EndGlobalSection
+EndGlobal
